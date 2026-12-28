@@ -158,17 +158,40 @@
       "bjy5aPQOHow",
       "JYJa1aurpdM",
       "3f94-vb0SOk",
-      "tHy6X444T0M"
+      "tHy6X444T0M",
+      "-xxWAzqyRqw"
+    ],
+    "assets/content/punjab/class10/mathematics/ch8.json": [
+      "Sz7I7JFdkrc",
+      "cFMJW_YNVxY",
+      "P1IrEYdTi5k",
+      "f7aMSJ37iuM",
+      "EJLbPjfkpmI",
+      "AA3PnT1DYbg",
+      "2wiK4MXYeng",
+      "cfgplsoqOMs",
+      "LCtzy8ZGGCU",
+      "yyZu5kbHfUU",
+      "pZaVTi1C0G8",
+      "WzfeE7nQIYU",
+      "1_orhg4BaBg"
+    ],
+    "assets/content/punjab/class10/mathematics/ch9.json": [
+      "g4UQojteTwM"
     ]
   },
   "extra": {
     "class10PhysicsModelPaper2027": {
       "youtubeId": "BC34rdVwliQ",
-      "label": "Class 10 Physics Model Paper 2027 \u2014 Full Solution"
+      "label": "Class 10 Physics Model Paper 2027 — Full Solution"
     },
     "class10SmartSyllabus2027Guide": {
       "youtubeId": "nA2TbIqHkXU",
       "label": "Class 10 Smart Syllabus 2027 Guide"
+    },
+    "class9PhysicsGuessPaper2027": {
+      "youtubeId": "DU_q5HNQpO0",
+      "label": "Class 9 Physics Guess Paper 2027 Punjab Board | Chapter 3 4 6 Pehle"
     }
   }
 }
